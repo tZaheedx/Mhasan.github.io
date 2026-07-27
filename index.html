@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ada Rivera — builder, researcher</title>
+<meta name="description" content="Personal profile: projects, research, and links.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="status-line" id="statusLine">
+      <span class="dot" aria-hidden="true"></span>
+      <span class="status-text">currently&nbsp;→&nbsp;<span id="statusValue">building this site</span></span>
+      <span class="cursor" aria-hidden="true"></span>
+    </div>
+
+    <h1 class="name">Ada Rivera</h1>
+    <p class="role">Software engineer &amp; independent researcher</p>
+    <p class="bio">
+      I build things with code and occasionally write papers about it.
+      This page collects everything in one place — what I'm making,
+      what I'm reading, and where else to find me.
+    </p>
+
+    <nav class="social-row" aria-label="Social links">
+      <a href="https://github.com/yourusername" target="_blank" rel="noopener">
+        <span class="icon">GH</span><span>GitHub</span>
+      </a>
+      <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener">
+        <span class="icon">in</span><span>LinkedIn</span>
+      </a>
+      <a href="https://twitter.com/yourusername" target="_blank" rel="noopener">
+        <span class="icon">X</span><span>Twitter</span>
+      </a>
+      <a href="https://scholar.google.com/citations?user=yourid" target="_blank" rel="noopener">
+        <span class="icon">SC</span><span>Scholar</span>
+      </a>
+      <a href="mailto:you@example.com">
+        <span class="icon">@</span><span>Email</span>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="panel" id="projects">
+    <div class="wrap">
+      <p class="eyebrow">01 — building</p>
+      <h2>Projects</h2>
+      <div class="card-grid">
+
+        <article class="card">
+          <p class="card-tag">python · cli</p>
+          <h3>Project One</h3>
+          <p>One or two sentences on what it does and why it exists. Keep it plain and specific.</p>
+          <a class="card-link" href="https://github.com/yourusername/project-one" target="_blank" rel="noopener">View repo →</a>
+        </article>
+
+        <article class="card">
+          <p class="card-tag">typescript · web</p>
+          <h3>Project Two</h3>
+          <p>One or two sentences on what it does and why it exists. Keep it plain and specific.</p>
+          <a class="card-link" href="https://github.com/yourusername/project-two" target="_blank" rel="noopener">View repo →</a>
+        </article>
+
+        <article class="card">
+          <p class="card-tag">rust · systems</p>
+          <h3>Project Three</h3>
+          <p>One or two sentences on what it does and why it exists. Keep it plain and specific.</p>
+          <a class="card-link" href="https://github.com/yourusername/project-three" target="_blank" rel="noopener">View repo →</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="panel panel--alt" id="research">
+    <div class="wrap">
+      <p class="eyebrow">02 — reading &amp; writing</p>
+      <h2>Research</h2>
+      <ul class="paper-list">
+
+        <li class="paper">
+          <div class="paper-meta">
+            <span class="paper-year">2025</span>
+            <span class="paper-venue">Conference / Journal Name</span>
+          </div>
+          <h3 class="paper-title">Title of the Paper Goes Here</h3>
+          <p class="paper-authors">Ada Rivera, Coauthor Name, Another Coauthor</p>
+          <div class="paper-links">
+            <a href="#" target="_blank" rel="noopener">PDF</a>
+            <a href="#" target="_blank" rel="noopener">DOI</a>
+            <a href="#" target="_blank" rel="noopener">Code</a>
+          </div>
+        </li>
+
+        <li class="paper">
+          <div class="paper-meta">
+            <span class="paper-year">2024</span>
+            <span class="paper-venue">Workshop Name</span>
+          </div>
+          <h3 class="paper-title">Another Paper Title</h3>
+          <p class="paper-authors">Ada Rivera, Coauthor Name</p>
+          <div class="paper-links">
+            <a href="#" target="_blank" rel="noopener">PDF</a>
+            <a href="#" target="_blank" rel="noopener">DOI</a>
+          </div>
+        </li>
+
+      </ul>
+    </div>
+  </section>
+
+  <section class="panel" id="contact">
+    <div class="wrap wrap--narrow">
+      <p class="eyebrow">03 — say hello</p>
+      <h2>Get in touch</h2>
+      <p class="contact-line">
+        Best way to reach me is <a href="mailto:you@example.com">email</a>.
+        I read everything, I don't always reply fast.
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© <span id="year"></span> Ada Rivera. Built by hand, no framework required.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
